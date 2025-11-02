@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Toggle Tab Layout",
+  "version": "1.0",
+  "description": "Toggle Tab Layout switches between the horizontal and vertical tab layout with a single keyboard shortcut.",
+  "permissions": [
+    "browserSettings"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "icons": {
+    "48": "/icons/ttl.png"
+  },
+  "commands": {
+    "ttl": {
+      "suggested_key": {
+        "default": "Ctrl+Alt+L"
+      },
+      "description": "Switches between the horizontal and vertical tab layout with this keyboard shortcut."
+    }
+  }
+}
